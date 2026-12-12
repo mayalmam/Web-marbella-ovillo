@@ -19,3 +19,5 @@ V57: portada limpia y tres recorridos seleccionables.
 V58: tres tonos de recorrido y portada sin tarjetas redundantes.
 
 Actualización v59: navegación directa a fichas y presentación automática del recorrido seleccionado (`ed209a778090b41fbb40483a1d0309627a505886`).
+
+Actualización v60: tarjeta táctil y reinicio automático de la animación de cada recorrido (`4434d0c27fe1901a104dea737a9d2083fa1525a3`).
