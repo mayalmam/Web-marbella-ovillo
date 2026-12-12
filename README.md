@@ -25,3 +25,5 @@ Actualización v60: tarjeta táctil y reinicio automático de la animación de c
 Actualización v61: eliminar cierre automático de tarjeta y permitir interacción durante la presentación (`ef4c86784ebc66e43ed4705e5129889476c98a2f`).
 
 Actualización v62: reproducir la presentación del recorrido 01 en cada carga de portada (`2b17b38f68f413e7d1abe04662ee8f77541e193a`).
+
+Actualización v63: iniciar la animación al entrar el mapa en pantalla y evitar el parpadeo inicial (`e628b908d8b76d427b15a7d6cb8af9f8f3cc0032`).
