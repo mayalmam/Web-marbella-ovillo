@@ -43,3 +43,5 @@ Actualización v69: piloto de Teresita sobre el mapa (`37df661b042ae8f855c2ef4cf
 Actualización v70: fotografía y nombre de parada junto a Teresita (`7292382fe0964f1ff138484a9fa786d96fa7293d`).
 
 Actualización v71: personaje y parada independientes (`e04355bcaecc98f7ee987d73c209920c3bdfcdea`).
+
+Actualización v72: tarjetas laterales con hilo (`43b74aea15cc9e5138bafb52e09cfc0a45a8d452`).
