@@ -33,3 +33,5 @@ Actualización v64: vinculación provisional de los 13 relatos, enlaces secundar
 Actualización v65: carrusel de dos tarjetas por parada (`2cf4bd7aa00021e89802f4c9b9ee2489773057ea`).
 
 Actualización v66: carrusel por páginas de dos tarjetas, sin salto de fila (`8460ea97948fcac79c2bc07ce688c8542e071771`).
+
+Actualización v67: identidad visual Memoria bordada (`113ea28e9fade61e40eaac624d8e0c2e7407ec51`).
