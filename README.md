@@ -37,3 +37,5 @@ Actualización v66: carrusel por páginas de dos tarjetas, sin salto de fila (`8
 Actualización v67: identidad visual Memoria bordada (`113ea28e9fade61e40eaac624d8e0c2e7407ec51`).
 
 Actualización v68: cuaderno ilustrado con navegación por miniaturas e índice de 13 relatos (`6db77ea42224e1b3c372a2dad3e6d7bec3055f83`).
+
+Actualización v69: piloto de Teresita sobre el mapa (`37df661b042ae8f855c2ef4cf402a010f3256477`).
