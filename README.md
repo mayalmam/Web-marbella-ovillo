@@ -11,3 +11,5 @@ Actualización: lectura en voz alta de Teresita la sombrillera, revisión `43c1f
 Portada tejida v54: mapa central en lino claro, 13 paradas interactivas, rutas bajo el mapa, bienvenida «Ahora te toca a ti» y fotos originales. Código fuente: rama `v50-ovillo` del repositorio principal.
 
 V55: mapa de ganchillo y prueba del recorrido 1.
+
+V56: mapa textil general y recorridos en fila.
