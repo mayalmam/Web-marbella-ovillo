@@ -39,3 +39,5 @@ Actualización v67: identidad visual Memoria bordada (`113ea28e9fade61e40eaac624
 Actualización v68: cuaderno ilustrado con navegación por miniaturas e índice de 13 relatos (`6db77ea42224e1b3c372a2dad3e6d7bec3055f83`).
 
 Actualización v69: piloto de Teresita sobre el mapa (`37df661b042ae8f855c2ef4cf402a010f3256477`).
+
+Actualización v70: fotografía y nombre de parada junto a Teresita (`7292382fe0964f1ff138484a9fa786d96fa7293d`).
