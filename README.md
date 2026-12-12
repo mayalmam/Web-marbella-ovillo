@@ -35,3 +35,5 @@ Actualización v65: carrusel de dos tarjetas por parada (`2cf4bd7aa00021e89802f4
 Actualización v66: carrusel por páginas de dos tarjetas, sin salto de fila (`8460ea97948fcac79c2bc07ce688c8542e071771`).
 
 Actualización v67: identidad visual Memoria bordada (`113ea28e9fade61e40eaac624d8e0c2e7407ec51`).
+
+Actualización v68: cuaderno ilustrado con navegación por miniaturas e índice de 13 relatos (`6db77ea42224e1b3c372a2dad3e6d7bec3055f83`).
