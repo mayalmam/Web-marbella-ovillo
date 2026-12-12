@@ -15,3 +15,5 @@ V55: mapa de ganchillo y prueba del recorrido 1.
 V56: mapa textil general y recorridos en fila.
 
 V57: portada limpia y tres recorridos seleccionables.
+
+V58: tres tonos de recorrido y portada sin tarjetas redundantes.
