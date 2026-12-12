@@ -47,3 +47,5 @@ Actualización v71: personaje y parada independientes (`e04355bcaecc98f7ee987d73
 Actualización v72: tarjetas laterales con hilo (`43b74aea15cc9e5138bafb52e09cfc0a45a8d452`).
 
 Actualización v73: personajes representativos (`c5b9ff06ce9fde767568a0d860585b97be48b6c5`).
+
+Actualización v74: fin de presentación y retratos laterales (`4244f533a0efbced82398747130c6cfb146c827c`).
