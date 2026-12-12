@@ -23,3 +23,5 @@ Actualización v59: navegación directa a fichas y presentación automática del
 Actualización v60: tarjeta táctil y reinicio automático de la animación de cada recorrido (`4434d0c27fe1901a104dea737a9d2083fa1525a3`).
 
 Actualización v61: eliminar cierre automático de tarjeta y permitir interacción durante la presentación (`ef4c86784ebc66e43ed4705e5129889476c98a2f`).
+
+Actualización v62: reproducir la presentación del recorrido 01 en cada carga de portada (`2b17b38f68f413e7d1abe04662ee8f77541e193a`).
