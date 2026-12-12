@@ -31,3 +31,5 @@ Actualización v63: iniciar la animación al entrar el mapa en pantalla y evitar
 Actualización v64: vinculación provisional de los 13 relatos, enlaces secundarios y contador del mapa (`9255cc3f30cb6bdf970844078a977f37618fd21f`).
 
 Actualización v65: carrusel de dos tarjetas por parada (`2cf4bd7aa00021e89802f4c9b9ee2489773057ea`).
+
+Actualización v66: carrusel por páginas de dos tarjetas, sin salto de fila (`8460ea97948fcac79c2bc07ce688c8542e071771`).
