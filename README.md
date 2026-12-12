@@ -7,3 +7,5 @@ Actualización solicitada: fotografías de las 13 paradas (54 imágenes), revisi
 Actualización: catálogo de 13 relatos y piloto Cortijo, revisión `9e5ec27a2ad36159716d09c3ddf82aebb1e84b18`.
 
 Actualización: lectura en voz alta de Teresita la sombrillera, revisión `43c1f5b45af24ccf0d53291b1978c13d4ed3073b`.
+
+Portada tejida v54: mapa central en lino claro, 13 paradas interactivas, rutas bajo el mapa, bienvenida «Ahora te toca a ti» y fotos originales. Código fuente: rama `v50-ovillo` del repositorio principal.
