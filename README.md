@@ -49,3 +49,5 @@ Actualización v72: tarjetas laterales con hilo (`43b74aea15cc9e5138bafb52e09cfc
 Actualización v73: personajes representativos (`c5b9ff06ce9fde767568a0d860585b97be48b6c5`).
 
 Actualización v74: fin de presentación y retratos laterales (`4244f533a0efbced82398747130c6cfb146c827c`).
+
+Actualización v75: Teresita lateral (`6a01214c08dbcb626feb4daddf9b0659efe78fb1`).
