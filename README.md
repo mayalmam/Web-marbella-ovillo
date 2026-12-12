@@ -29,3 +29,5 @@ Actualización v62: reproducir la presentación del recorrido 01 en cada carga d
 Actualización v63: iniciar la animación al entrar el mapa en pantalla y evitar el parpadeo inicial (`e628b908d8b76d427b15a7d6cb8af9f8f3cc0032`).
 
 Actualización v64: vinculación provisional de los 13 relatos, enlaces secundarios y contador del mapa (`9255cc3f30cb6bdf970844078a977f37618fd21f`).
+
+Actualización v65: carrusel de dos tarjetas por parada (`2cf4bd7aa00021e89802f4c9b9ee2489773057ea`).
