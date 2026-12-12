@@ -45,3 +45,5 @@ Actualización v70: fotografía y nombre de parada junto a Teresita (`7292382fe0
 Actualización v71: personaje y parada independientes (`e04355bcaecc98f7ee987d73c209920c3bdfcdea`).
 
 Actualización v72: tarjetas laterales con hilo (`43b74aea15cc9e5138bafb52e09cfc0a45a8d452`).
+
+Actualización v73: personajes representativos (`c5b9ff06ce9fde767568a0d860585b97be48b6c5`).
