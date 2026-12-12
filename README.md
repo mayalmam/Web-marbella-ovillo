@@ -13,3 +13,5 @@ Portada tejida v54: mapa central en lino claro, 13 paradas interactivas, rutas b
 V55: mapa de ganchillo y prueba del recorrido 1.
 
 V56: mapa textil general y recorridos en fila.
+
+V57: portada limpia y tres recorridos seleccionables.
