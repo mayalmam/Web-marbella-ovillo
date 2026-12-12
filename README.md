@@ -17,3 +17,5 @@ V56: mapa textil general y recorridos en fila.
 V57: portada limpia y tres recorridos seleccionables.
 
 V58: tres tonos de recorrido y portada sin tarjetas redundantes.
+
+Actualización v59: navegación directa a fichas y presentación automática del recorrido seleccionado (`ed209a778090b41fbb40483a1d0309627a505886`).
