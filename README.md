@@ -5,3 +5,5 @@ Vista de pruebas de la rama `v50-ovillo` del repositorio `mayalmam/Web-marbella-
 Actualización solicitada: fotografías de las 13 paradas (54 imágenes), revisión `47575b351e30dbca7ff0d04e71320a86ed1ce836`.
 
 Actualización: catálogo de 13 relatos y piloto Cortijo, revisión `9e5ec27a2ad36159716d09c3ddf82aebb1e84b18`.
+
+Actualización: lectura en voz alta de Teresita la sombrillera, revisión `43c1f5b45af24ccf0d53291b1978c13d4ed3073b`.
