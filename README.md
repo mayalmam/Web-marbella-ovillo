@@ -51,3 +51,5 @@ Actualización v73: personajes representativos (`c5b9ff06ce9fde767568a0d860585b9
 Actualización v74: fin de presentación y retratos laterales (`4244f533a0efbced82398747130c6cfb146c827c`).
 
 Actualización v75: Teresita lateral (`6a01214c08dbcb626feb4daddf9b0659efe78fb1`).
+
+Actualización v76: anclaje lateral CSS (`53c67217cc9deb76356ef5907cd460a2c7703818`).
