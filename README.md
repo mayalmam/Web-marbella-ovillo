@@ -55,3 +55,5 @@ Actualización v75: Teresita lateral (`6a01214c08dbcb626feb4daddf9b0659efe78fb1`
 Actualización v76: anclaje lateral CSS (`53c67217cc9deb76356ef5907cd460a2c7703818`).
 
 Actualización v77: piloto de memoria en capas en Cortijo de Miraflores (`70976d8cb70740675174a7147472afd4c92d6138`).
+
+Actualización v78: diorama del Cortijo y figura de la niña en relieve (`6f00fdac458836df8f0e2ac5ffcd17df99ce0ef5`).
