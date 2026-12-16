@@ -57,3 +57,5 @@ Actualización v76: anclaje lateral CSS (`53c67217cc9deb76356ef5907cd460a2c77038
 Actualización v77: piloto de memoria en capas en Cortijo de Miraflores (`70976d8cb70740675174a7147472afd4c92d6138`).
 
 Actualización v78: diorama del Cortijo y figura de la niña en relieve (`6f00fdac458836df8f0e2ac5ffcd17df99ce0ef5`).
+
+Actualización v79: maqueta WebGL 3D del Cortijo, rotación y zoom táctiles (`97cde47d8d480d82e71f89947f7218d1784e5ae7`).
