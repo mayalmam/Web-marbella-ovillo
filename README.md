@@ -73,3 +73,5 @@ Actualización v84: maqueta diagonal del recorrido 1 con capas de fotografías p
 Actualización v85: plano geográfico orientado, misma referencia de cinco paradas y separación de fotografía de memoria y edificio (`195b1ad7b88d067524a8cc69a6e54c42ba8f4d2b`).
 
 V85.1: encuadre más amplio y ajuste de separación entre título y fotografías (`ee6f358087105575a3f58bdee75155ad4d8dfbde`).
+
+V86: vuelve la maqueta tejida; composición fotográfica semitransparente alterna junto a cada parada y posiciones relativas orientativas (`5a33ecae4c2828b8585820dfd5d5037a3eb33172`).
