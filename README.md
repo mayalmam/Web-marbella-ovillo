@@ -65,3 +65,5 @@ Actualización v80: modo de renderizado 3D compatible con Canvas 2D cuando WebGL
 Actualización v81: portada editorial a pantalla completa con mapa protagonista y lema lateral, sin modificar la web estable (`5ac2b8c70834c22203c780bb6348d60c5897ba22`).
 
 Actualización v82: primera pantalla íntegramente cartográfica en móvil y escritorio; encuadre vertical y controles superpuestos (`c4adc1db491409348c75f4e8916467f3dcb94e73`).
+
+Actualización v83: menor ampliación inicial en pantallas verticales, vista completa y acercamiento opcional con controles táctiles (`0f2720f09b6634105ca22604aef008ce3790d452`).
