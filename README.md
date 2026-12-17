@@ -71,3 +71,5 @@ Actualización v83: menor ampliación inicial en pantallas verticales, vista com
 Actualización v84: maqueta diagonal del recorrido 1 con capas de fotografías propias de cada parada, botones ampliados y tarjetas de recorrido con fotografías (`65e89efdb56aee66244588716b41db8f906903c0`).
 
 Actualización v85: plano geográfico orientado, misma referencia de cinco paradas y separación de fotografía de memoria y edificio (`195b1ad7b88d067524a8cc69a6e54c42ba8f4d2b`).
+
+V85.1: encuadre más amplio y ajuste de separación entre título y fotografías (`ee6f358087105575a3f58bdee75155ad4d8dfbde`).
