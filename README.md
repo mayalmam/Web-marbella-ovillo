@@ -63,3 +63,5 @@ Actualización v79: maqueta WebGL 3D del Cortijo, rotación y zoom táctiles (`9
 Actualización v80: modo de renderizado 3D compatible con Canvas 2D cuando WebGL no está disponible (`d09fe83ba97f4ceb0acb74ccdad702b39464232a`).
 
 Actualización v81: portada editorial a pantalla completa con mapa protagonista y lema lateral, sin modificar la web estable (`5ac2b8c70834c22203c780bb6348d60c5897ba22`).
+
+Actualización v82: primera pantalla íntegramente cartográfica en móvil y escritorio; encuadre vertical y controles superpuestos (`c4adc1db491409348c75f4e8916467f3dcb94e73`).
