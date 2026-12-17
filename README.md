@@ -69,3 +69,5 @@ Actualización v82: primera pantalla íntegramente cartográfica en móvil y esc
 Actualización v83: menor ampliación inicial en pantallas verticales, vista completa y acercamiento opcional con controles táctiles (`0f2720f09b6634105ca22604aef008ce3790d452`).
 
 Actualización v84: maqueta diagonal del recorrido 1 con capas de fotografías propias de cada parada, botones ampliados y tarjetas de recorrido con fotografías (`65e89efdb56aee66244588716b41db8f906903c0`).
+
+Actualización v85: plano geográfico orientado, misma referencia de cinco paradas y separación de fotografía de memoria y edificio (`195b1ad7b88d067524a8cc69a6e54c42ba8f4d2b`).
