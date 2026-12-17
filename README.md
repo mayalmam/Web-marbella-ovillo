@@ -79,3 +79,5 @@ V86: vuelve la maqueta tejida; composición fotográfica semitransparente altern
 V86.1: pequeñas correcciones de posición de las capas pares, menú y marcadores (`68c4654fd2a5c6fc2c14c834e31fb2d745b07339`).
 
 V87: fotografía documental sin marcos sobrantes, 20 galerías con imagen central y miniaturas interactivas, preservando originales y pies de foto (`502d3a10616654dded4648b922eb3f1c612d0d74`).
+
+V88: maqueta textil con geometría OpenStreetMap, corrección de posiciones del recorrido 1 y seis orientaciones fotográficas (`614c6745ba651c33ecf53340a39b027affeb1bc3`).
