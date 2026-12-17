@@ -61,3 +61,5 @@ Actualización v78: diorama del Cortijo y figura de la niña en relieve (`6f00fd
 Actualización v79: maqueta WebGL 3D del Cortijo, rotación y zoom táctiles (`97cde47d8d480d82e71f89947f7218d1784e5ae7`).
 
 Actualización v80: modo de renderizado 3D compatible con Canvas 2D cuando WebGL no está disponible (`d09fe83ba97f4ceb0acb74ccdad702b39464232a`).
+
+Actualización v81: portada editorial a pantalla completa con mapa protagonista y lema lateral, sin modificar la web estable (`5ac2b8c70834c22203c780bb6348d60c5897ba22`).
