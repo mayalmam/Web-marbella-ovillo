@@ -81,3 +81,5 @@ V86.1: pequeñas correcciones de posición de las capas pares, menú y marcadore
 V87: fotografía documental sin marcos sobrantes, 20 galerías con imagen central y miniaturas interactivas, preservando originales y pies de foto (`502d3a10616654dded4648b922eb3f1c612d0d74`).
 
 V88: maqueta textil con geometría OpenStreetMap, corrección de posiciones del recorrido 1 y seis orientaciones fotográficas (`614c6745ba651c33ecf53340a39b027affeb1bc3`).
+
+V89: nueva maqueta textil continua, relieve de hilo, encuadre adaptado a pantalla y proyección geográfica conservada (`916f003069f8ad76fd178eff5f297c115866e172`).
