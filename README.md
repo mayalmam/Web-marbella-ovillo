@@ -75,3 +75,5 @@ Actualización v85: plano geográfico orientado, misma referencia de cinco parad
 V85.1: encuadre más amplio y ajuste de separación entre título y fotografías (`ee6f358087105575a3f58bdee75155ad4d8dfbde`).
 
 V86: vuelve la maqueta tejida; composición fotográfica semitransparente alterna junto a cada parada y posiciones relativas orientativas (`5a33ecae4c2828b8585820dfd5d5037a3eb33172`).
+
+V86.1: pequeñas correcciones de posición de las capas pares, menú y marcadores (`68c4654fd2a5c6fc2c14c834e31fb2d745b07339`).
